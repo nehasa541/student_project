@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Add Student</h1>
+
+<form method="POST" enctype="multipart/form-data">
+    {% csrf_token %}
+
+    <input type="text" name="full_name" placeholder="Full Name">
+
+    <br><br>
+
+    <input type="text" name="place" placeholder="Place">
+
+    <br><br>
+
+    <textarea name="address" placeholder="Address"></textarea>
+
+    <br><br>
+
+    <input type="number" name="age" placeholder="Age">
+
+    <br><br>
+
+    <input type="text" name="course" placeholder="Course">
+
+    <br><br>
+
+    <input type="file" name="profile_picture">
+
+    <br><br>
+
+    <button type="submit">
+        Save Student
+    </button>
+</form>
+</body>
+</html>
